@@ -1,5 +1,3 @@
-# Welcome to the AiMLops oss-mlops-platform wiki!
-
 **Project Duration:** January 24, 2025 - May 9, 2025 (concludes with final presentation)
 
 ## Project Goals and Results
