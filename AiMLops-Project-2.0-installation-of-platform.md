@@ -2,7 +2,7 @@
 
 ## Hardware & Operating Systems
 
-- **macOS**: MacBooks with [Homebrew](https://brew.sh/) package manager
+- **MacOS**: MacBooks with [Homebrew](https://brew.sh/) package manager
 - **Windows**: Machines running [WSL2](https://docs.microsoft.com/en-us/windows/wsl/install) (Windows Subsystem for Linux)
 - **Linux**: Ubuntu instances in cloud environments
 
