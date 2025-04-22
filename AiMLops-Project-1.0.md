@@ -54,7 +54,6 @@ Team members should have:
 - Basic knowledge of Jupyter notebooks
 - Fundamental understanding of GitHub ML/AI project structures
 - Basic familiarity with:
-  - Machine learning pipelines
   - Artificial Intelligence concepts
   - Kubernetes
   - MLflow
@@ -65,7 +64,7 @@ Team members should have:
 #### Regular Meetings
 
 - **Monday**: Project owner meeting (1.5 hours)
-- **Friday**: Status meeting with teacher and course members (30-45 minutes)
+- **Friday**: Status meeting with teacher and course members Bi weekly (30-45 minutes)
 - **Weekly**: Project group internal meetings (1-2 hours)
 
 #### Time Allocation
