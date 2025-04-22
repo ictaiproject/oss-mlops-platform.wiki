@@ -1,1 +1,1 @@
-Welcome to the oss-mlops-platform wiki!
+Welcome to the AiMLops oss-mlops-platform wiki!
