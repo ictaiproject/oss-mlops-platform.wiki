@@ -37,8 +37,7 @@ This project focuses on implementing, upgrading, and securing a machine learning
 
 Team members will gain experience with:
 
-- **Machine Learning (ML)** pipeline fundamentals
-- Running example ML pipelines
+- Running Demo ML pipelines
 - Setting up and managing GitHub repositories
 - Installing ML/AI platform instances from scratch
 
