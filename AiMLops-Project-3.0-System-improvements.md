@@ -85,6 +85,6 @@ Detailed configuration guides for each service are available in separate wiki pa
 - [MLflow HTTPS Configuration](https://github.com/ictaiproject/oss-mlops-platform/wiki/HTTP-%E2%80%90--HTTPS-for-MLflow)
 - [Grafana HTTPS Configuration](https://github.com/ictaiproject/oss-mlops-platform/wiki/HTTP-%E2%80%90--HTTPS-Grafana)
 - [Prometheus HTTPS Configuration](https://github.com/ictaiproject/oss-mlops-platform/wiki/HTTP-%E2%80%90--HTTPS-Prometheus)
-- [MLflow Pipeline UI HTTPS Configuration](link-to-pipeline-ui-page)
+- [MLflow Pipeline UI HTTPS Configuration](https://github.com/ictaiproject/oss-mlops-platform/wiki/HTTP-%E2%80%90--HTTPS-MLflow-Pipeline-UI)
 
 > **Note:** This is an introduction page. See individual service pages for detailed configuration instructions.
