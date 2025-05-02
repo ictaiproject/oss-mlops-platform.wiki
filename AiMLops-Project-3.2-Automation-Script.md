@@ -57,21 +57,6 @@ Several scripts read from and write to configuration files, primarily `config.en
     *   Reads `SSL_PROVIDER` from `config.env` to determine the correct path for the cert-manager overlay configuration.
     *   Uses the `update_config_var` function (defined within this script) to update the `DOMAIN` variable in various component configuration files.
 
-### 3. `create_cluster.sh`
-
-*   **Purpose:** Creates a local Kubernetes cluster using Kind with specific configurations for the MLOps platform.
-*   **Functionality:**
-    *   Reads `CLUSTER_NAME`, `HOST_IP`, and optionally `INSTALL_LOCAL_REGISTRY` environment variables.
-    *   Uses `kind create cluster` with a YAML configuration passed via stdin.
-    *   Specifies the Kubernetes node image (`kindest/node:v1.24.0`).
-    *   Configures Kind networking:
-        *   Sets `ipFamily: dual` (IPv4/IPv6).
-        *   Sets the `apiServerAddress` to the provided `HOST_IP`.
-    *   Configures the control-plane node:
-        *   Adds the label `ingress-ready=true`.
-        *   Maps host ports 80 and 443 to the container's ports 80 and 443 for ingress traffic.
-    *   If `INSTALL_LOCAL_REGISTRY` is `true`, configures `containerd` within the Kind node to use a registry mirror (`http://kind-registry:5000` accessible via `${HOST_IP}:5001` from the host).
-    *   Increases `fs.inotify.max_user_watches` and `fs.inotify.max_user_instances` sysctl settings within the control-plane container to prevent potential file watching limits issues.
 
 ### 4. `SSL_Creation.sh`
 
