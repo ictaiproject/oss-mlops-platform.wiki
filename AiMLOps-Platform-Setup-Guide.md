@@ -2,12 +2,33 @@
 
 ## 🚀 1. Cloning the Repository
 
-### 1.1 Clone the MLOps Repository
+### 1.1 Clone the MLOps Repository (Full Clone)
 ```sh
 # Replace <repo-url> with the actual repository link
 git clone <repo-url>
 cd oss-mlops-platform
 ```
+
+---
+
+### 1.2 Clone a Specific Branch or Directory (e.g., Sparse Checkout for 'https-setup-script/scripts')
+
+If you only want to work with the `https-setup-script/scripts` folder (reducing download size and time):
+
+```sh
+# Clone the repository without checking out files
+git clone --no-checkout https://github.com/ictaiproject/oss-mlops-platform.git
+cd oss-mlops-platform
+
+# Enable sparse-checkout and configure it to fetch only the desired directory
+git sparse-checkout init --cone
+git sparse-checkout set https-setup-script/scripts
+
+# Check out the contents
+git checkout
+```
+> **Tip:**  
+> You can use this approach for any directory, just change the path in `git sparse-checkout set <directory>`.
 
 ---
 
@@ -21,8 +42,7 @@ Verify installation:
 docker --version
 ```
 
-
-
+---
 
 ## 🔧 3. Troubleshooting Issues
 
@@ -65,6 +85,7 @@ kubectl apply -f mlflow-deployment.yaml
 ---
 
 ## 🎯 Conclusion
-- Ensure **Docker is installed correctly.
+- Ensure **Docker is installed** correctly.
 - If any **pods are failing**, check logs and redeploy.
 - **Keep repositories updated** and sync with upstream regularly.
+- Use **sparse-checkout** if you only need specific directories or scripts to optimize your workflow.
