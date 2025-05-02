@@ -83,18 +83,9 @@ else
 fi
 ```
 
-#### 🔴 7. Unquoted variables in conditions
-```bash
-if [ "$INSTALL_RAY" = true ]; then
-```
-**Problem**: Comparisons to unquoted or unset variables may fail.
 
-**Fix**: Quote all variables:
-```bash
-if [ "$INSTALL_RAY" = "true" ]; then
-```
 
-#### 🔴 8. Hardcoded `kind` context
+#### 🔴 7. Hardcoded `kind` context
 ```bash
 kubectl cluster-info --context kind-$CLUSTER_NAME
 ```
@@ -105,7 +96,7 @@ kubectl cluster-info --context kind-$CLUSTER_NAME
 kubectl config get-contexts -o name | grep "$CLUSTER_NAME" | xargs kubectl cluster-info --context
 ```
 
-#### 🔴 9. `INSTALL_TYPE` used without being defined
+#### 🔴 8. `INSTALL_TYPE` used without being defined
 ```bash
 if [ "$INSTALL_TYPE" = "cloud" ]; then
 ```
@@ -113,7 +104,7 @@ if [ "$INSTALL_TYPE" = "cloud" ]; then
 
 **Fix**: Either define `INSTALL_TYPE` from `config.env` or remove the block.
 
-#### 🔴 10. Doesn't cleanup temp file if `kubectl apply` fails permanently
+#### 🔴 9. Doesn't cleanup temp file if `kubectl apply` fails permanently
 ```bash
 tmp_file=$(mktemp)
 # later rm "$tmp_file"
