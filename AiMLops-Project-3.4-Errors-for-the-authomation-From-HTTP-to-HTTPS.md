@@ -12,13 +12,12 @@ This document outlines the key issues encountered during the setup of the OSS ML
 ```
 
 ### 🧾 Cause
-This happens because the `CLUSTER_NAME` variable is used in the script but is not defined in the sourced `config.env` file.
+This happens because the `CLUSTER_NAME` variable is used in the script but is not defined in the sourced `config.env` file. There was one error in the uninstalled script file that everytime , we do the uninsallation of the project , then it will remove all the variable inside the config.env involving the CLUSTER_NAME also.
+
 
 ### ✅ Resolution
-Ensure `CLUSTER_NAME` is defined in `config.env` like so:
-```bash
-CLUSTER_NAME=my-cluster
-```
+I have updated the uninstall.sh file , where we can the name will not get removed. 
+
 
 ---
 
@@ -55,7 +54,14 @@ nothing selected by ConfigMap.[noVer].[noGrp]/ssl-config.[noNs]
 
 ### 🧾 Cause
 The Kubernetes ConfigMap named `ssl-config` is required but is missing. This often means:
-- The script `Kubernetes_ssl_configmap_creation.sh` or `User_ssl_details.sh` wasn't run
+- Before running the Project , make sure that u have created a configmap in the Kustomization.
+- For example , add these lines inside the mlflow base kustomization.yaml 
+```bash 
+configMapGenerator:
+- name: mlflow-configmap
+  envs:
+  - config.env
+´´´
 - The ConfigMap was not applied correctly
 
 ### ✅ Resolution
