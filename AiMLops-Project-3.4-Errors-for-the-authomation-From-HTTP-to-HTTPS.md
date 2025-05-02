@@ -61,7 +61,7 @@ configMapGenerator:
 - name: mlflow-configmap
   envs:
   - config.env
-´´´
+```
 - The ConfigMap was not applied correctly
 
 ### ✅ Resolution
