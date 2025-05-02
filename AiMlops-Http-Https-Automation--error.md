@@ -65,4 +65,4 @@ Then include that YAML in your Kustomize `resources:` list or treat it as part o
 ---
 
 **Last Updated:** 2025-05-02  
-**Author:** Ayush Ghimire (generated with help from ChatGPT)
+**Author:** Ayush Ghimire (generated with help from genAI)
