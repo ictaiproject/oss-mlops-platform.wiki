@@ -83,10 +83,45 @@ We created a diagnostic script to automate checks for all three errors. See [`di
 
 ---
 
-## 📌 Summary
+## Errors
+* [Webhook Certificate Trust Error](#webhook-certificate-trust-error)
+* [Retry Warning during SSL Resource Apply](#retry-warning-during-ssl-resource-apply)
+* [Kustomize Accumulation Error](#kustomize-accumulation-error)
+* [Replacement Patch Failure](#replacement-patch-failure)
 
-| Error ID | Issue                                 | Resolution Summary                              |
-|----------|----------------------------------------|-------------------------------------------------|
-| E1       | `CLUSTER_NAME` unbound                | Add `CLUSTER_NAME` in `config.env`              |
-| E2       | Kustomize paths unresolved            | Ensure Kubeflow manifests are correctly cloned  |
-| E3       | `ssl-config` ConfigMap missing        | Re-run ConfigMap creation script                |
+## Webhook Certificate Trust Error
+### Error Message
+Error from server (InternalError): error when creating "...letsclusterissuer.yaml": Internal error occurred: failed calling webhook "webhook.cert-manager.io": failed to call webhook: Post "https://cert-manager-webhook.cert-manager.svc:443/mutate?timeout=10s": x509: certificate signed by unknown authority
+### Cause
+cert-manager’s webhook was re-enabled too early, before the self-signed webhook certificate was trusted.
+### Impact
+Resources like ClusterIssuer and Certificate could not be created.
+
+## Retry Warning during SSL Resource Apply
+### Error Message
+WARNING: Failed to apply letsclusterissuer.yaml, will retry later...
+WARNING: Failed to apply letscertificate.yaml, will retry later...
+### Cause
+Due to the webhook trust error above.
+### Impact
+SSL resources were not successfully created at this point.
+
+## Kustomize Accumulation Error
+### Error Message
+Error: accumulating resources: accumulation err='accumulating resources from '../../mlflow/env/local': '/home/ubuntu/oss-mlops-platform/deployment/mlflow/env/local' must resolve to a file'
+### Cause
+Kustomize expected a file at deployment/mlflow/env/local, but found a directory (or possibly a broken symlink or missing file).
+### Impact
+Kustomize cannot build the manifest tree.
+
+## Replacement Patch Failure
+### Error Message
+unable to find field "metadata.annotations.cert-manager.io/cluster-issuer" in replacement target
+### Cause
+You're using replacements in kustomization.yaml, but the field to be replaced doesn't exist in the base resources.
+### Impact
+Kustomize build fails due to the missing annotation.
+
+
+
+
