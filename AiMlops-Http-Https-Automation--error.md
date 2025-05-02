@@ -5,55 +5,6 @@ This document summarizes common errors encountered during the Kubernetes SSL and
 
 ---
 
-## ❌ Error: `The connection to the server localhost:8080 was refused`
-
-**Cause:**
-Kubernetes is trying to connect to a default kubeconfig pointing at `localhost:8080`, but no cluster is running at that address.
-
-**Fix:**
-1. **Check current context**:
-   ```bash
-   kubectl config get-contexts
-   ```
-
-2. **Switch to a valid cluster context**:
-   ```bash
-   kubectl config use-context <your-context-name>
-   ```
-
-3. **If you're using Kind (local)**:
-   - Make sure the cluster is running:
-     ```bash
-     kind get clusters
-     ```
-   - If not, create it:
-     ```bash
-     kind create cluster --name oss-mlops
-     ```
-
-4. **If deploying to a cloud cluster**, ensure:
-   - It's running and accessible.
-   - Your kubeconfig is properly configured (e.g., via `aws eks update-kubeconfig` or GKE/GCP tools).
-
----
-
-## ❌ Error: `HEAD detached from <commit>` during `git commit`
-
-**Cause:**
-You are in a detached HEAD state (not on any branch), so `git commit` will not persist to a meaningful branch.
-
-**Fix:**
-1. Create or switch to a branch:
-   ```bash
-   git checkout -b your-branch-name
-   ```
-2. Then commit:
-   ```bash
-   git commit -m "Script file created for the HTTPS"
-   ```
-
----
-
 ## ❌ Issue: Kustomize dynamic overlay selection not working
 
 **Cause:**
