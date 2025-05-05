@@ -142,6 +142,9 @@ To validate that the HTTPS setup is working correctly:
     ```
     Check for successful connection and API responses/Console access without certificate errors (if using a trusted CA).
 
+![image](https://github.com/user-attachments/assets/71d22bf9-910b-46ed-8ed4-529203e18ca7)
+
+
 ## References
 
 -   [MinIO Documentation](https://min.io/docs/minio/kubernetes/upstream/index.html)
