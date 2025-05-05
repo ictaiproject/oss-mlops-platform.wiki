@@ -1,6 +1,6 @@
 # Welcome to the OSS MLOps Platform Wiki! 👩‍💻🌐
 
-This Wiki is your comprehensive guide to understanding, setting up, and utilizing the **OSS MLOps Platform**. Whether you're a researcher, educator, developer, or student, this platform empowers you to efficiently manage machine learning workflows with cutting-edge tools and practices.
+This Wiki is your comprehensive guide to understanding, setting up, and utilizing the ** AIMLOPS OSS MLOps Platform**. Whether you're a researcher, educator, developer, or student, this platform empowers you to efficiently manage machine learning workflows with cutting-edge tools and practices.
 
 ---
 
