@@ -89,3 +89,5 @@ kubectl apply -f mlflow-deployment.yaml
 - If any **pods are failing**, check logs and redeploy.
 - **Keep repositories updated** and sync with upstream regularly.
 - Use **sparse-checkout** if you only need specific directories or scripts to optimize your workflow.
+
+## For additional setup guides you can check the main repository: https://github.com/OSS-MLOPS-PLATFORM/oss-mlops-platform/blob/main/tools/CLI-tool/Installations%2C%20setups%20and%20usage.md
