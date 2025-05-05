@@ -1,49 +1,113 @@
 head to the https://portal.azure.com/
 Login with your school email.
 Head over to the virtual machines. 
-Create new virtual machine
-Subscription Azure for students
-Resource group name as you wish
-Virtual machine name as you wish
-For the availability zones northeurope dont have much options at the moment so you need to change to US East for example
+# AiMLOps Platform Setup Guide on Azure Cloud
+
+This guide provides step-by-step instructions to set up an AiMLOps Platform virtual machine (VM) on Azure Cloud.
+
+---
+
+## Prerequisites
+
+- Access to [Azure Portal](https://portal.azure.com/).
+- A valid school email to log in to Azure.
+- An active **Azure for Students** subscription.
+
+---
+
+## Step 1: Create a Virtual Machine (VM)
+
+1. Log in to the [Azure Portal](https://portal.azure.com/) using your school email credentials.
+2. Navigate to **Virtual Machines** and click **Create** > **Virtual Machine**.
+3. Configure the following settings:
+   - **Subscription**: Choose **Azure for Students**.
+   - **Resource Group**: Create a new resource group or select an existing one.
+   - **Virtual Machine Name**: Enter a name of your choice.
+   - **Region**: Select **East US** (as **North Europe** may have limited availability options).
+   - **Image**: Select the latest **Ubuntu** version (e.g., Ubuntu 24.04).
+   - **Size**: Choose a VM with **4 cores and 16 GB memory** (minimum tested configuration: 10 GB memory).
+
+   > **Note**: Keep the rest of the settings as default unless you are confident about making changes.
+
 ![image](https://github.com/user-attachments/assets/8dd57f5f-c9b8-4aee-88aa-6e5ef2ea75ea)
-In this setup we choose 4 cores and 16gb memory. Bare in mind that system minimum we have tested is 10gb memory at minimum.
-Image you can have Ubuntu latest during this project we have tested with Ubuntu 24.04.
-Rest of the setup you can keep as it is. Only make changes if you are sure what you are changing.
+
+4. During the setup process, download the **key pair** to your local computer when prompted.
+
+---
 
 ![image](https://github.com/user-attachments/assets/9c51b1ef-8977-439c-b672-1a7797cdb505)
-In creation you will be asked to save key pair to your computer
 
-Wait for the deployment to finish.
+## Step 2: Deploy the Virtual Machine
+
+1. Wait for the deployment process to complete.
+2. Click on **Go to Resource** once the deployment is finished.
+
+---
+
+
 ![image](https://github.com/user-attachments/assets/08493074-0053-442b-b75d-d8186bf6c781)
-Click go to resource. 
-Click connect. You have two options one to connect and one to connect with bastion. In this test we use connect.
+
+## Step 3: Connect to the Virtual Machine
+
+1. Click on **Connect**.
+2. Choose the **SSH in Browser** option for a hassle-free connection:
+   - Check the box **I understand** and click **Connect**.
+   - When prompted, type `yes` to proceed with the connection.
+
+   > Alternatively, you can use the key pair downloaded earlier for SSH connection from your local machine.
+
+3. Once connected, you will have access to the virtual machine via the browser.
+
+---
+
 ![image](https://github.com/user-attachments/assets/ff80fd6c-fb46-4fce-8d28-af5d19be30de)
-Azure allows you to connect in browser which is hassle free option. You can also use keypair you downloaded earlier for the ssh connection.
-In this test we user ssh in browser option.
-Check the box I understand and click connect.
+
 ![image](https://github.com/user-attachments/assets/e596c5e0-791e-4ac2-8257-2785d8117810)
+
 Connection will ask you to proceed with typing yes
+
 ![image](https://github.com/user-attachments/assets/e696e3e8-5c2f-437a-811f-3c7462148d16)
 
-Gongratulations you have now connected to the virtual machine.
+## Step 4: Prepare the Environment
 
-Run the following commands:
-sudo apt update
-sudo apt install git -y
+1. Update the system and install Git:
+   ```bash
+   sudo apt update
+   sudo apt install git -y
+   ```
 
-Clone the repository:
-git clone --branch https-setup-script https://github.com/ictaiproject/oss-mlops-platform.git
+2. Clone the repository and switch to the specified branch:
+   ```bash
+   git clone --branch https-setup-script https://github.com/ictaiproject/oss-mlops-platform.git
+   cd oss-mlops-platform
+   ```
 
-Verify the branch:
-cd oss-mlops-platform
-git branch
+3. Verify that you are on the correct branch:
+   ```bash
+   git branch
+   ```
 
-Install the dependencies:
-sudo apt install python3-pip -y
-pip install -r requirements.txt
-sudo apt install docker.io -y
+4. Install the required dependencies:
+   ```bash
+   sudo apt install python3-pip -y
+   pip install -r requirements.txt
+   sudo apt install docker.io -y
+   ```
 
-WEll done. You can continue to ./ setup.sh with sudo or without depending on your setup.
+---
+
+## Step 5: Run the Setup Script
+
+1. Execute the setup script:
+   ```bash
+   ./setup.sh
+   ```
+   > You can run the script with or without `sudo`, depending on your setup.
+
+---
+
+Congratulations! You have successfully set up the AiMLOps Platform on Azure Cloud. You can now proceed with your project.
+
+---
 
 
