@@ -73,7 +73,7 @@ Easily manage SSH configurations using our [SSH Guide for WSL2](https://github.c
 ## 🌐 Resources
 
 - **📂 Repository:** [GitHub Repository](https://github.com/ictaiproject/oss-mlops-platform)
-- **💬 Community Discussions:** [GitHub Discussions](https://github.com/ictaiproject/oss-mlops-platform/discussions)
+
 
 ---
 
