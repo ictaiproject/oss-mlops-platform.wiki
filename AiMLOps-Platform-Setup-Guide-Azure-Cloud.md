@@ -8,7 +8,7 @@ This guide provides step-by-step instructions to set up an AiMLOps Platform virt
 
 - Access to [Azure Portal](https://portal.azure.com/).
 - A valid school email to log in to Azure.
-- An active **Azure for Students** subscription. (This is 100$ free credits)
+- An active **Azure for Students** [Student](https://azure.microsoft.com/en-us/free/students) subscription. (This is 100$ free credits)
 
 ---
 
