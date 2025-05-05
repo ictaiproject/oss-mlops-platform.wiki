@@ -26,3 +26,24 @@ Check the box I understand and click connect.
 Connection will ask you to proceed with typing yes
 ![image](https://github.com/user-attachments/assets/e696e3e8-5c2f-437a-811f-3c7462148d16)
 
+Gongratulations you have now connected to the virtual machine.
+
+Run the following commands:
+sudo apt update
+sudo apt install git -y
+
+Clone the repository:
+git clone --branch https-setup-script https://github.com/ictaiproject/oss-mlops-platform.git
+
+Verify the branch:
+cd oss-mlops-platform
+git branch
+
+Install the dependencies:
+sudo apt install python3-pip -y
+pip install -r requirements.txt
+sudo apt install docker.io -y
+
+WEll done. You can continue to ./ setup.sh with sudo or without depending on your setup.
+
+
