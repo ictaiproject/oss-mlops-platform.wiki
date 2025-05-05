@@ -132,6 +132,9 @@ To validate that the HTTPS setup is working correctly:
     ```
     Check for the Prometheus web interface and ensure the connection is secure (check browser padlock or `curl` TLS details) without certificate errors (if using a trusted CA). You should also verify that Grafana (if used) can still query this Prometheus instance using the new HTTPS URL.
 
+![image](https://github.com/user-attachments/assets/d48c803d-7c75-49d0-afe1-fba94da4ffc9)
+
+
 ## References
 
 -   [Prometheus Documentation](https://prometheus.io/docs/introduction/overview/)
