@@ -1,6 +1,3 @@
-head to the https://portal.azure.com/
-Login with your school email.
-Head over to the virtual machines. 
 # AiMLOps Platform Setup Guide on Azure Cloud
 
 This guide provides step-by-step instructions to set up an AiMLOps Platform virtual machine (VM) on Azure Cloud.
