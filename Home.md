@@ -25,7 +25,7 @@ The **OSS MLOps Platform** is an open-source solution designed to simplify and s
 - [System Improvements Overview](https://github.com/ictaiproject/oss-mlops-platform/wiki/AiMLops-Project-3.0-System-improvements)
 - [Automation Script](https://github.com/ictaiproject/oss-mlops-platform/wiki/AiMLops-Project-3.2-Automation-Script)
 - [Bash Script Analysis](https://github.com/ictaiproject/oss-mlops-platform/wiki/AiMLops-Project-3.4-Bash-Script-analysis)
-- [Kubernetes Errors](https://github.com/ictaiproject/oss-mlops-platform/wiki/AiMLops-Project-3.5-Kubenetes-Errors)
+- [Kubernetes Errors](https://github.com/ictaiproject/oss-mlops-platform/wiki/AiMLops-Project-3.3-Kubenetes-Errors)
 - [Questions Summary](https://github.com/ictaiproject/oss-mlops-platform/wiki/AiMLops-Project-3.5-Questions-Summary)
 
 ### 🧪 **Testing and Finalization**
