@@ -131,6 +131,10 @@ To validate that the HTTPS setup is working correctly:
     ```
     Check for the Grafana login page or dashboard content and ensure the connection is secure (check browser padlock or `curl` TLS details) without certificate errors (if using a trusted CA).
 
+
+![image](https://github.com/user-attachments/assets/2232f92e-7518-41c4-95c8-565576311e6a)
+
+
 ## References
 
 -   [Grafana Documentation](https://grafana.com/docs/grafana/latest/)
