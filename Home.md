@@ -1,4 +1,4 @@
-# Welcome to the OSS MLOps Platform Wiki! 👩‍💻🌐
+# Welcome to the OSS MLOps Platform Wiki! 
 
 This Wiki is your comprehensive guide to understanding, setting up, and utilizing the **AIMLOPS OSS MLOps Platform**. Whether you're a researcher, educator, developer, or student, this platform empowers you to efficiently manage machine learning workflows with cutting-edge tools and practices.
 
@@ -77,4 +77,4 @@ Easily manage SSH configurations using our [SSH Guide for WSL2](https://github.c
 
 ---
 
-Thank you for being part of the **OSS MLOps Platform** community! Together, we aim to make machine learning workflows accessible, scalable, and impactful. 💡✨
+This documentation is reorganized in more professional way with command " Technical writer style" in Copilot using, Claude 3,7 thinking, Gemini pro 2.5 and Chatgpt 4.1
