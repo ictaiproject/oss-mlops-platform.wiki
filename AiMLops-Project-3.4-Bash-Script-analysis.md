@@ -220,7 +220,3 @@ trap 'rm -f "$tmp_file"' EXIT
   - Always verify cluster name before deletion
   - Use wait conditions for resources to be ready
   - Implement proper retry logic with backoff
-
-## Conclusion
-
-By understanding and applying these concepts, you can create more robust, maintainable, and safer Bash scripts for your MLOps platform setup. The most critical improvements involve proper variable quoting, error handling, and safe cleanup procedures.
