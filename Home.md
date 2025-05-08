@@ -66,7 +66,7 @@ Secure and optimize your platform components:
 - [Prometheus Configuration](https://github.com/ictaiproject/oss-mlops-platform/wiki/HTTP-%E2%80%90--HTTPS-Prometheus)
 
 ### 🖧 **SSH Configuration for Windows Subsystem for Linux (WSL2)**
-Easily manage SSH configurations using our [SSH Guide for WSL2](https://github.com/ictaiproject/oss-mlops-platform/wiki/AIMLOPS-SSH-Configuration-Guide-for-WSL2).
+Easily manage SSH configurations using our [SSH Guide for WSL2](https://github.com/ictaiproject/oss-mlops-platform/wiki/AIMLOPS-Platform-Setup-Guide-SSH-Configuration-Guide-for-WSL2).
 
 ---
 
