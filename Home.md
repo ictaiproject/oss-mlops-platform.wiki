@@ -12,7 +12,7 @@ The **OSS MLOps Platform** is an open-source solution designed to simplify and s
 
 ## 📖 Table of Contents
 
-### 🚀 **Getting Started**
+###  **Getting Started**
 - [Platform Setup Guide](https://github.com/ictaiproject/oss-mlops-platform/wiki/AiMLOps-Platform-Setup-Guide)
 - [Installation of the Platform](https://github.com/ictaiproject/oss-mlops-platform/wiki/AiMLops-Project-2.0-installation-of-platform)
 - [Demo Walkthrough](https://github.com/ictaiproject/oss-mlops-platform/wiki/AiMLops-DEMO)
