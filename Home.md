@@ -4,7 +4,7 @@ This Wiki is your comprehensive guide to understanding, setting up, and utilizin
 
 ---
 
-## 🌟 Overview
+##  Overview
 
 The **OSS MLOps Platform** is an open-source solution designed to simplify and streamline machine learning operations (MLOps). Built with scalability, automation, and collaboration in mind, it provides a robust framework for managing the entire lifecycle of machine learning projects—from experimentation to deployment.
 
