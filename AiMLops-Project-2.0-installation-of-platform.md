@@ -84,3 +84,5 @@ To optimize WSL2 performance, especially when using Docker, configure its resour
     WSL will automatically use the new settings the next time it starts.
 
 > **Note**: The installation heavily relies on Docker. Ensure Docker is correctly installed, configured with sufficient resources (as detailed above), and running before starting the `./setup.sh` script.
+
+**Note Windows**:Some case windows might crash when doing the WSL installation. This can be prevented by switching off integrated graphic card.
