@@ -20,9 +20,10 @@ We maintain a forked repository of the OSS MLOPS Platform:
 
 ### Working Branches
 
-- **Main branch**: [ictaiproject/oss-mlops-platform](https://github.com/ictaiproject/oss-mlops-platform)
-- **Ayush's branch**: [ictaiproject/oss-mlops-platform/tree/ayush](https://github.com/ictaiproject/oss-mlops-platform/tree/ayush)
-- **HTTPS setup branch**: [ictaiproject/oss-mlops-platform/tree/https-setup-script](https://github.com/ictaiproject/oss-mlops-platform/tree/https-setup-script)
+- **Main branch**: [ictaiproject/oss-mlops-platform](https://github.com/ictaiproject/oss-mlops-platform)  // Local installation
+- **Ayush's branch**: [ictaiproject/oss-mlops-platform/tree/ayush](https://github.com/ictaiproject/oss-mlops-platform/tree/ayush) // Http Local installation
+- **HTTPS setup branch**: [ictaiproject/oss-mlops-platform/tree/https-setup-script](https://github.com/ictaiproject/oss-mlops-platform/tree/https-setup-script)  // Https cloud installation
+- **Local Branch**: [https://github.com/ictaiproject/oss-mlops-platform/tree/local](https://github.com/ictaiproject/oss-mlops-platform/tree/local) // Local and cloud installation with fixed image and Cpouta manual moving of file is automated
 
 ## Cloud Environment
 
